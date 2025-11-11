@@ -1,0 +1,44 @@
+.home {
+  background-image: url("../../assets/fondo.jpg");
+  background-position: center;
+  height: 1000px;
+  color: white;
+}
+
+.header {
+  color: white;
+  background-color: rgba(0, 0, 255, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0px 8px 10px rgba(0, 0, 0, 0.3);
+}
+
+.headerup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.headerdown {
+  display: flex;
+  justify-content: center;
+}
+
+select {
+  border: 0;
+  background-color: transparent;
+  color: white;
+  padding: 1%;
+}
+
+select#Select option {
+  background-color: blue;
+  color: white; /* opcional: texto blanco para mejor contraste */
+  border-radius: 5px;
+}
+
+.placeholder {
+  text-align: center;
+}

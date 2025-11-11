@@ -1,0 +1,36 @@
+ <div class="container">
+
+  <select id="miSelect" [(ngModel)]="valorSeleccionado">
+    <option value="">-- Seleccione --</option>
+    @for (opcion of listaOpciones; track opcion.valor) {
+      <option value="{{ opcion.valor }}">{{ opcion.texto }}</option>
+    }
+  </select>
+
+  <select id="miSelect" [(ngModel)]="valorSeleccionado">
+    <option value="">-- Seleccione --</option>
+    @for (opcion of listaOpciones; track opcion.valor) {
+      <option value="{{ opcion.valor }}">{{ opcion.texto }}</option>
+    }
+  </select>
+
+  <select id="miSelect" [(ngModel)]="valorSeleccionado">
+    <option value="">-- Seleccione --</option>
+    @for (opcion of listaOpciones; track opcion.valor) {
+      <option value="{{ opcion.valor }}">{{ opcion.texto }}</option>
+    }
+  </select>
+
+  <select id="Select">
+
+      <option value="">Seleccione</option>
+      <option>
+        <a routerLink="principal">principal</a></option>
+      <option>
+        <a routerLink="secundaria">secundaria</a>
+      </option>
+      <option>c</option>
+
+  </select>
+
+</div>

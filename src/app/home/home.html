@@ -1,0 +1,42 @@
+<div class="home">
+  <div class="header">
+    <div class="headerup">
+      <img src="../LOGO-HERYSAN.png" alt="Logo Herysan" width="100">
+      <h1>HERYSAN </h1>
+      <h2> Technologies</h2>
+    </div>
+    <div class="headerdown">
+      <select id="Select">
+          <option value="">Seleccione</option>
+          <option>principal</option>
+          <option>secundaria</option>
+          <option>c</option>
+      </select>
+
+
+      <select id="Select" [(ngModel)]="selectedComponent"
+      (change)="onComponentChange(selectedComponent)"
+    class="form-select">
+        <option value="">seleccion 2</option>
+          @for (comp of components; track comp.value) {
+            <option value="{{ comp.value }}">{{comp.label}}</option>
+          }
+      </select>
+    </div>
+  </div>
+
+<!-- Método Usando ngSwitch -->
+<div class="container">
+  <!--Área donde se cargará el componente seleccionado-->
+    <div class="component-container" [ngSwitch]="selectedComponent">
+      <app-principal *ngSwitchCase="'component1'"></app-principal>
+      <app-secundaria *ngSwitchCase="'component2'"></app-secundaria>
+      <div *ngSwitchDefault class="placeholder">
+        <img src="../LOGO-HERYSAN.png" alt="Logo Herysan">
+      </div>
+    </div>
+  </div><!--div de container-->
+
+
+
+</div><!--este es el div de .home-->
