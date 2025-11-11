@@ -17,8 +17,8 @@ export class Home {
 
   // Lista de opciones para el desplegable
   components = [
-    { value: 'component1', label: 'Componente 1' },
-    { value: 'component2', label: 'Componente 2' }
+    { value: 'component1', label: 'Principal' },
+    { value: 'component2', label: 'Secundaria' }
   ];
 
   onComponentChange(value: string): void {
