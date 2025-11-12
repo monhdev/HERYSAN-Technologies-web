@@ -33,6 +33,7 @@
     <div class="component-container" [ngSwitch]="selectedComponent">
       <app-principal *ngSwitchCase="'component1'"></app-principal>
       <app-secundaria *ngSwitchCase="'component2'"></app-secundaria>
+      <app-carousel *ngSwitchCase="'component3'"></app-carousel>
       <div *ngSwitchDefault class="placeholder">
         <img class="logo" src="../LOGO-HERYSAN.png" alt="Logo Herysan">
       </div>
