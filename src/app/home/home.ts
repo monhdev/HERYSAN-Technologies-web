@@ -5,10 +5,12 @@ import { Principal } from "../components/principal/principal";
 import { Secundaria } from "../components/secundaria/secundaria"
 import { RouterLink } from "@angular/router";
 import { Carousel } from '../components/carousel/carousel';
+import { Carousel2 } from '../components/carousel2/carousel2';
+import { Scroll } from '../components/scroll/scroll';
 
 @Component({
   selector: 'app-home',
-  imports: [ Carousel, Principal, Secundaria, RouterLink, CommonModule, FormsModule],
+  imports: [ Scroll, Carousel2, Carousel, Principal, Secundaria, RouterLink, CommonModule, FormsModule],
   templateUrl: './home.html',
   styleUrl: './home.css'
 })
@@ -20,7 +22,9 @@ export class Home {
   components = [
     { value: 'component1', label: 'Principal' },
     { value: 'component2', label: 'Secundaria' },
-    { value: 'component3', label: 'Carousel' }
+    { value: 'component3', label: 'Carousel' },
+    { value: 'component4', label: 'Carousel2' },
+    { value: 'component5', label: 'Scroll' }
   ];
 
   onComponentChange(value: string): void {
