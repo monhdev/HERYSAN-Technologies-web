@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Carousel3 } from './carousel3';
+import { Software } from './software';
 
-describe('Carousel3', () => {
-  let component: Carousel3;
-  let fixture: ComponentFixture<Carousel3>;
+describe('Software', () => {
+  let component: Software;
+  let fixture: ComponentFixture<Software>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Carousel3]
+      imports: [Software]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Carousel3);
+    fixture = TestBed.createComponent(Software);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

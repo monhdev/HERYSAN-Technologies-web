@@ -1,11 +1,22 @@
 <div class="container my-5">
+  <br>
   <h2 class="text-center mb-4">Galería de Fotos</h2>
 
-  <!-- Carrusel personalizado -->
+  <!-- Carrusel con efecto 3D -->
   <div class="carousel-container">
-    <div class="carousel-wrapper">
-      <!-- Imagen actual -->
-      <div class="carousel-slide" (click)="openModal(images[currentIndex()])">
+    <div class="carousel-3d-wrapper">
+
+      <!-- Imagen anterior (izquierda) -->
+      <div class="carousel-slide slide-prev" (click)="prevSlide()">
+        <img
+          [src]="images[getPrevIndex()].src"
+          [alt]="images[getPrevIndex()].alt"
+          class="carousel-image"
+        >
+      </div>
+
+      <!-- Imagen actual (centro) -->
+      <div class="carousel-slide slide-active" (click)="openModal(images[currentIndex()])">
         <img
           [src]="images[currentIndex()].src"
           [alt]="images[currentIndex()].alt"
@@ -15,6 +26,15 @@
           <h3>{{ images[currentIndex()].title }}</h3>
           <p class="mb-0"><small>Haz click para ampliar</small></p>
         </div>
+      </div>
+
+      <!-- Imagen siguiente (derecha) -->
+      <div class="carousel-slide slide-next" (click)="nextSlide()">
+        <img
+          [src]="images[getNextIndex()].src"
+          [alt]="images[getNextIndex()].alt"
+          class="carousel-image"
+        >
       </div>
 
       <!-- Botón anterior -->
@@ -75,7 +95,7 @@
           class="btn-close btn-close-white"
           (click)="closeModal()"
           aria-label="Cerrar"
-        ></button>
+        >X</button>
       </div>
       <div class="modal-body">
         <img

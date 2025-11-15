@@ -1,4 +1,6 @@
-<div class="home">
+
+<div [class]="selectedComponent">
+
   <div class="header">
     <div class="headerup">
       <img src="../LOGO-HERYSAN.png" alt="Logo Herysan" width="100">
@@ -6,55 +8,62 @@
       <h2>Technologies</h2>
     </div>
     <div class="headerdown">
+      <button (click)="selectedComponent='component6'">Inicio</button>
+
       <button (click)="selectedComponent='component1'">Hardware</button>
 
       <button (click)="selectedComponent='component2'">Software</button>
 
+      <button (click)="selectedComponent='component3'">Galeria</button>
 
-      <select id="Select">
-          <option value="">Desplegable</option>
-          <option>Hardware</option>
-          <option>Software</option>
-          <option>Redes</option>
-          <option>Ideas</option>
-          <option>Soluciones</option>
-      </select>
+      <button (click)="selectedComponent='component5'">Historia</button>
 
-
-      <select id="Select" [(ngModel)]="selectedComponent"
-      (change)="onComponentChange(selectedComponent)"
-    class="form-select">
-        <option value="">Desplegable</option>
-          @for (comp of components; track comp.value) {
-            <option value="{{ comp.value }}">{{comp.label}}</option>
-          }
-      </select>
     </div>
   </div>
 
-
   <div class="container">
-
-    <!---->
-
     <!-- Método Usando ngSwitch -->
     <!--Área donde se cargará el componente seleccionado-->
+
     <div class="component-container" [ngSwitch]="selectedComponent">
-      <app-principal *ngSwitchCase="'component1'"></app-principal>
-      <app-secundaria *ngSwitchCase="'component2'"></app-secundaria>
+      <app-hardware *ngSwitchCase="'component1'"></app-hardware>
+      <app-software *ngSwitchCase="'component2'"></app-software>
       <app-carousel *ngSwitchCase="'component3'"></app-carousel>
-      <app-carousel2 *ngSwitchCase="'component4'"></app-carousel2>
       <app-scroll *ngSwitchCase="'component5'"></app-scroll>
+
       <div *ngSwitchDefault class="placeholder">
-        <img class="logo" src="../LOGO-HERYSAN.png" alt="Logo Herysan">
+
+        <div class="texto-logo">
+
+          <p>En HERYSAN Tecnologies nos sentimos orgullosos de ofrecer soluciones tecnologicas a medida de las necesidades de nuestros clientes, poniendo a su disposición un equipo altamente cualificado en soluciones tanto de hardware como software.</p>
+          <img class="logo" src="../LOGO-HERYSAN.png" alt="Logo Herysan">
+
+
+        </div>
+
       </div>
-    </div>
+
+
+
+      <!--
+      @if (!selectedComponent) { <app-inicio></app-inicio>}
+      @if (selectedComponent === 'component1'){ <app-hardware></app-hardware> }
+      @if (selectedComponent === 'component2'){ <app-software></app-software> }
+      @if (selectedComponent === 'component3'){ <app-carousel></app-carousel> }
+      @if (selectedComponent === 'component4'){ <app-carousel2></app-carousel2> }
+      @if (selectedComponent === 'component5'){ <app-scroll></app-scroll> }
+      @if (selectedComponent === 'component6'){ <app-inicio></app-inicio> }
+-->
+    </div><!--div component-container-->
   </div><!--div de container-->
 
-@if ( selectedComponent === 'component1' ) { <app-principal></app-principal> }
 
-@if ( selectedComponent === 'component2' ) { <app-secundaria></app-secundaria> }
+
+
 
 </div><!--este es el div de .home-->
 
 
+<div class="footer">
+    <p>© 2025 HERYSAN Technologies. Todos los derechos reservados.</p>
+  </div>

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Lista } from './lista';
+import { Hardware } from './hardware';
 
-describe('Lista', () => {
-  let component: Lista;
-  let fixture: ComponentFixture<Lista>;
+describe('Hardware', () => {
+  let component: Hardware;
+  let fixture: ComponentFixture<Hardware>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Lista]
+      imports: [Hardware]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Lista);
+    fixture = TestBed.createComponent(Hardware);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

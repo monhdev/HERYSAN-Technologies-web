@@ -6,7 +6,6 @@ interface ImageData {
   alt: string;
   title: string;
 }
-
 @Component({
   selector: 'app-carousel',
   imports: [ CommonModule],
@@ -17,22 +16,22 @@ export class Carousel {
   images: ImageData[] = [
     {
       src: '../image1.jpg',
-      alt: 'Imagen1',
+      alt: 'Imagen 1',
       title: 'Primera imagen'
     },
     {
       src: '../image2.jpg',
-      alt: 'Imagen2',
+      alt: 'Imagen 2',
       title: 'Segunda imagen'
     },
     {
       src: '../image3.jpg',
-      alt: 'Imagen3',
+      alt: 'Imagen 3',
       title: 'Tercera imagen'
     },
     {
       src: '../image4.jpg',
-      alt: 'Imagen4',
+      alt: 'Imagen 4',
       title: 'Cuarta imagen'
     }
   ];
@@ -60,13 +59,23 @@ export class Carousel {
   openModal(image: ImageData) {
     this.selectedImage.set(image);
     this.showModal.set(true);
-    document.body.style.overflow = 'hidden'; // Prevenir scroll
+    document.body.style.overflow = 'hidden';
   }
 
   closeModal() {
     this.showModal.set(false);
     this.selectedImage.set(null);
-    document.body.style.overflow = 'auto'; // Restaurar scroll
+    document.body.style.overflow = 'auto';
+  }
+
+  // Obtener índice previo (con wrap-around)
+  getPrevIndex(): number {
+    return this.currentIndex() === 0 ? this.images.length - 1 : this.currentIndex() - 1;
+  }
+
+  // Obtener índice siguiente (con wrap-around)
+  getNextIndex(): number {
+    return this.currentIndex() === this.images.length - 1 ? 0 : this.currentIndex() + 1;
   }
 
 }

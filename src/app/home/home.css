@@ -1,5 +1,13 @@
-.home {
-  background-image: url("../../assets/fondo.jpg");
+.component3, .component4 {
+  background-image: url("../../assets/fondo6.png");
+  background-position: center;
+  height: 1000px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.component1, .component2, .component6, .component5 {
+  background-image: url("../../assets/fondo8.png");
   background-position: center;
   height: 1000px;
   color: white;
@@ -29,17 +37,18 @@
   justify-content: center;
 }
 
-select {
-  border: transparent;
-  background-color: transparent;
+.footer {
+  background-color: rgb(0, 0, 255);
   color: white;
-  padding: 1%;
+  text-align: center;
+  font-weight: bold;
+  position: relative;
+  bottom: 0;
 }
 
-select#Select option {
-  background-color: blue;
-  color: white;
-  border: transparent;
+.footer p {
+  margin: 0;
+  padding: 1%
 }
 
 .placeholder {
@@ -57,17 +66,30 @@ button {
   margin: 0 10px 0 10px;
 }
 
-button:hover,
-select:hover {
+button:hover {
   transform: scale(1.1);
 }
 
-select:active {
-  border: transparent;
+.texto-logo {
+  display: flex;
+  flex-direction: row;
+  font-size: 2rem;
+  font-weight: bold;
+  align-items: center;
 }
 
-select:checked {
-  border: transparent;
+
+
+ /**/
+@media (max-width: 992px) {
+  .texto-logo {
+    flex-direction: column;
+  }
 }
 
+@media (max-width: 768px) {
+  .texto-logo {
+    flex-direction: column;
+  }
+}
 
