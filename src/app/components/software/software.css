@@ -1,6 +1,7 @@
 /* Reset y estilos base */
 .scroll-reveal-container {
   overflow-x: hidden;
+  height: auto;
 }
 
 
@@ -29,6 +30,7 @@
 
 .historia-subtitle {
   font-size: 1.5rem;
+  font-weight: bold;
   margin-bottom: 40px;
   opacity: 0.9;
 }
@@ -97,7 +99,7 @@ img {
 
 /* Responsive */
 @media (max-width: 992px) {
-  .hero-title {
+  .historia-title {
     font-size: 3rem;
   }
 
@@ -115,11 +117,11 @@ img {
 }
 
 @media (max-width: 768px) {
-  .hero-title {
+  .historia-title {
     font-size: 2.5rem;
   }
 
-  .hero-subtitle {
+  .historia-subtitle {
     font-size: 1.2rem;
   }
 

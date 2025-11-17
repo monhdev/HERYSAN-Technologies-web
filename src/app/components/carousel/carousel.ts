@@ -17,22 +17,22 @@ export class Carousel {
     {
       src: '../image1.jpg',
       alt: 'Imagen 1',
-      title: 'Primera imagen'
+      title: 'Equipo especializado en hadware'
     },
     {
       src: '../image2.jpg',
       alt: 'Imagen 2',
-      title: 'Segunda imagen'
+      title: 'Creación de software personalizado'
     },
     {
       src: '../image3.jpg',
       alt: 'Imagen 3',
-      title: 'Tercera imagen'
+      title: 'Tu PC totalmente customizado'
     },
     {
       src: '../image4.jpg',
       alt: 'Imagen 4',
-      title: 'Cuarta imagen'
+      title: 'apps personalizadas'
     }
   ];
 

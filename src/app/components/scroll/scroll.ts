@@ -40,13 +40,6 @@ export class Scroll implements OnInit, OnDestroy {
     }
   ];
 
-  stats = [
-  { number: '500+', label: 'Proyectos completados' },
-  { number: '50K+', label: 'Usuarios activos' },
-  { number: '15+', label: 'Años de experiencia' },
-  { number: '99%', label: 'Satisfacción' }
-];
-
   ngOnInit() {
     // Configurar Intersection Observer para detectar cuando los elementos son visibles
     this.observer = new IntersectionObserver(

@@ -3,31 +3,32 @@
   overflow-x: hidden;
 }
 
-/* Hero Section */
-.hero-section {
-  height: 95vh;
+/* history Section */
+.history-section {
+  height: 85vh;
   display: flex;
   align-items: center;
   justify-content: left;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-color: rgba(0, 0, 0, .7);
+  /*background: linear-gradient(135deg, #667eea 25%, #764ba2 100%);*/
   color: white;
   text-align: center;
   position: relative;
 }
 
-.hero-content {
+.history-content {
   max-width: 800px;
   padding: 0 20px;
 }
 
-.hero-title {
+.history-title {
   font-size: 4rem;
   font-weight: 700;
   margin-bottom: 20px;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
-.hero-subtitle {
+.history-subtitle {
   font-size: 1.5rem;
   margin-bottom: 40px;
   opacity: 0.9;
@@ -38,7 +39,6 @@
   bottom: 40px;
   left: 50%;
   transform: translateX(-50%);
-  color: white;
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -68,7 +68,8 @@
 
 /* Content Sections */
 .content-wrapper {
-  background: #f8f9fa;
+  background-color: rgba(0, 0, 0, .7);
+  color: white;
 }
 
 .content-section {
@@ -77,7 +78,7 @@
 }
 
 .content-section:nth-child(even) {
-  background: white;
+  background-color: rgba(0, 0, 0, .7);
 }
 
 .image-container {
@@ -130,14 +131,14 @@
 .section-title {
   font-size: 2.5rem;
   font-weight: 700;
-  color: #2d3748;
+  color: #ffffff;
   margin-bottom: 20px;
   line-height: 1.2;
 }
 
 .section-text {
   font-size: 1.1rem;
-  color: #718096;
+  color: #ffffff;
   line-height: 1.8;
   margin-bottom: 30px;
 }
@@ -265,7 +266,7 @@
 
 /* Responsive */
 @media (max-width: 992px) {
-  .hero-title {
+  .history-title {
     font-size: 3rem;
   }
 
@@ -283,11 +284,11 @@
 }
 
 @media (max-width: 768px) {
-  .hero-title {
+  .history-title {
     font-size: 2.5rem;
   }
 
-  .hero-subtitle {
+  .history-subtitle {
     font-size: 1.2rem;
   }
 
