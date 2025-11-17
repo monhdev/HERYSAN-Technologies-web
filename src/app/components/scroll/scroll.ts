@@ -15,8 +15,8 @@ export class Scroll implements OnInit, OnDestroy {
 
   sections = [
     {
-      title: 'Bienvenido a nuestra historia',
-      text: 'Descubre cómo comenzó todo. Una aventura que cambió la forma en que vemos el mundo digital.',
+      title: 'Únete a nuestra comunidad y forma parte de algo extraordinario.',
+      text: 'Se parte de la comunidad HerySan, según nuestros clientes algo mas que una empresa, una identidad.',
       image: '../image1.jpg',
       imagePosition: 'left'
     },

@@ -54,6 +54,11 @@
   animation: bounce 2s infinite;
 }
 
+.cta-content img {
+  width: 100%;
+  border-radius: 15px;
+}
+
 @keyframes bounce {
   0%, 20%, 50%, 80%, 100% {
     transform: translateY(0) rotate(-45deg);
@@ -210,24 +215,6 @@
   font-size: 1.2rem;
   margin-bottom: 40px;
   opacity: 0.9;
-}
-
-.btn-cta {
-  background: white;
-  color: #667eea;
-  border: none;
-  padding: 15px 40px;
-  font-size: 1.1rem;
-  font-weight: 700;
-  border-radius: 30px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-}
-
-.btn-cta:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
 }
 
 /* Animaciones de entrada */
