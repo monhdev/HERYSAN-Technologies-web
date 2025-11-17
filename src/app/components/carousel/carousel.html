@@ -8,20 +8,13 @@
 
       <!-- Imagen anterior (izquierda) -->
       <div class="carousel-slide slide-prev" (click)="prevSlide()">
-        <img
-          [src]="images[getPrevIndex()].src"
-          [alt]="images[getPrevIndex()].alt"
-          class="carousel-image"
-        >
+        <img [src]="images[getPrevIndex()].src" [alt]="images[getPrevIndex()].alt"
+          class="carousel-image">
       </div>
 
       <!-- Imagen actual (centro) -->
       <div class="carousel-slide slide-active" (click)="openModal(images[currentIndex()])">
-        <img
-          [src]="images[currentIndex()].src"
-          [alt]="images[currentIndex()].alt"
-          class="carousel-image"
-        >
+        <img [src]="images[currentIndex()].src" [alt]="images[currentIndex()].alt" class="carousel-image">
         <div class="carousel-caption">
           <h3>{{ images[currentIndex()].title }}</h3>
           <p class="mb-0"><small>Haz click para ampliar</small></p>
@@ -30,28 +23,18 @@
 
       <!-- Imagen siguiente (derecha) -->
       <div class="carousel-slide slide-next" (click)="nextSlide()">
-        <img
-          [src]="images[getNextIndex()].src"
-          [alt]="images[getNextIndex()].alt"
-          class="carousel-image"
-        >
+        <img [src]="images[getNextIndex()].src" [alt]="images[getNextIndex()].alt" class="carousel-image">
       </div>
 
       <!-- Botón anterior -->
       <button
-        class="carousel-control carousel-control-prev"
-        (click)="prevSlide()"
-        aria-label="Anterior"
-      >
+        class="carousel-control carousel-control-prev" (click)="prevSlide()" aria-label="Anterior">
         <span class="carousel-control-icon">‹</span>
       </button>
 
       <!-- Botón siguiente -->
       <button
-        class="carousel-control carousel-control-next"
-        (click)="nextSlide()"
-        aria-label="Siguiente"
-      >
+        class="carousel-control carousel-control-next" (click)="nextSlide()" aria-label="Siguiente">
         <span class="carousel-control-icon">›</span>
       </button>
     </div>
@@ -66,23 +49,6 @@
       ></button>
     </div>
   </div>
-
-  <!-- Miniaturas
-  <div class="row mt-4 g-3">
-    <div class="col-6 col-md-3" *ngFor="let image of images; let i = index">
-      <div
-        class="thumbnail"
-        [class.active]="i === currentIndex()"
-        (click)="goToSlide(i)"
-      >
-        <img [src]="image.src" [alt]="image.alt" class="img-thumbnail">
-        <div class="thumbnail-overlay">
-          <span>Ver</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>-->
 
 <!-- Modal para imagen ampliada -->
 <div class="modal-backdrop" *ngIf="showModal()" (click)="closeModal()">

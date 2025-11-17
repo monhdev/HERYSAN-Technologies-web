@@ -18,7 +18,6 @@ export class Home {
 
   selectedComponent: string = 'component6';
 
-  // Lista de opciones para el desplegable
   components = [
     { value: 'component1', label: 'Hardware' },
     { value: 'component2', label: 'Software' },

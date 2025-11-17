@@ -1,13 +1,5 @@
 
-.component3, .component4 {
-  /*background-image: url("../../assets/fondo6.png");*/
-  background-position: center;
-  height: 100vh;
-  color: white;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-.component1, .component2, .component6, .component5 {
+.component3, .component4, .component1, .component2, .component6, .component5 {
   background-position: center;
   height: 100vh;
   color: white;

@@ -1,5 +1,4 @@
 .texto-logo {
-  background-image: url("../../../assets/fondo6.png");
   display: flex;
   flex-direction: row;
   font-size: 2rem;

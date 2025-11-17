@@ -1,11 +1,8 @@
-/* Reset y estilos base */
 .scroll-reveal-container {
   overflow-x: hidden;
   height: auto;
 }
 
-
-/* historia Section */
 .historia-section {
   height: 95vh;
   display: flex;
